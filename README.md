@@ -8,7 +8,7 @@ When machines can produce more with less human labor, who owns them? Who decides
 
 This manifesto calls for public ownership of automated production, shorter working hours, a guaranteed income, basic services and direct democracy. It asks what bargaining power people will have if both production and the use of force are automated.
 
-**[Read in English](en/manifesto.en.md)** · [Download all 11 editions for offline reading](downloads/manifesto.web.zip) · [Get all editable texts](downloads/manifesto.markdown.zip)
+**[Read online in 11 languages](https://uselessclass.github.io/)** · **[Read in English](en/manifesto.en.md)** · [Download all 11 editions for offline reading](downloads/manifesto.web.zip) · [Get all editable texts](downloads/manifesto.markdown.zip)
 
 ## Read in your language
 
